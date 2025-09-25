@@ -60,7 +60,7 @@ device_manager = DeviceManager()
 device_manager.sync_effects = False;
 
 # Gets key mapping information (see the csv file), generates the 7 colors of the rainbow (TODO: make that one a little better), and grab the current device (our keyboard)
-mapping_information = read_config_csv("/home/kdempsey/Desktop/keyboardlayout.csv")
+mapping_information = read_config_csv("keyboardlayout.csv")
 rainbow_colors_for_keys = generate_rainbow_colors(7)
 current_device = device_manager.devices[0]
 
